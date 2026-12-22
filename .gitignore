@@ -1,0 +1,15 @@
+# licensed or large data stays local
+*.csv
+*.rds
+reports_monthly/
+
+# script outputs
+fig_*.png
+graph_*.png
+
+# R and macOS
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+.DS_Store
