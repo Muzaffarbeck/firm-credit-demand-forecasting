@@ -67,4 +67,4 @@ The model does not predict exact amounts, but it ranks firms consistently. Sorte
 4. **Invest in richer firm-level data**, such as location, loan applications and rejections. Another national indicator would face the same 0.89% limit.
 5. **Retrain every year** to account for shocks such as the pandemic and the energy crisis.
 
-Data preparation, validation and limitations are covered in the [README](README.md) and the [original PDF](docs/Executive_Summary_Makhmudov_M.pdf).
+Data preparation, validation and limitations are covered in the [README](README.md) and the [original PDF](docs/Executive%20Summary_Makhmudov_M.pdf).
