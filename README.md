@@ -4,7 +4,7 @@ Can survey and text-based sentiment improve one-year-ahead forecasts of firms' b
 
 The setting is NRW.BANK, which needs an early indicator of credit demand to plan its financing programmes. It was my project for *Machine Learning for Economists* (Prof. Zimmermann), M.Sc. Economics, University of Cologne, August 2026.
 
-**Read more:** [executive summary](EXECUTIVE_SUMMARY.md) · [original two-page PDF](docs/Executive%20Summary_Makhmudov_M.pdf)
+**Read more:** [executive summary](EXECUTIVE_SUMMARY.md) · [original two-page PDF](docs/Executive%20Summary_Makhmudov_M.pdf) · [slides](docs/Deep_dive_Makhmudov_M.pdf)
 
 ## Key findings
 
